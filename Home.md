@@ -1,4 +1,4 @@
-![Bild](test.jpg)
+![test.jpg](test.jpg)
 Welcome to the wikitest wiki!
 <!DOCTYPE html>
 <head>
